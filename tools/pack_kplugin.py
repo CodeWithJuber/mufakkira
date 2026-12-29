@@ -1,34 +1,45 @@
 #!/usr/bin/env python3
-"""Pack the Mufakkira custom plugin bundle into a .kplugin zip (stdlib only).
+"""Pack a Kimi plugin directory into a .kplugin ZIP archive (pure stdlib).
 
-Usage: python3 tools/pack_kplugin.py [plugin_dir] [output.kplugin]
+Usage: python3 tools/pack_kplugin.py [bundle_dir]
+Default bundle_dir: repository root containing kimi.plugin.json.
+Excludes .git, __pycache__, .mufakkira, SQLite DBs and tests/docs/tools dev extras? No — keeps
+only plugin payload paths (kimi.plugin.json, locales/, skills/, assets/, README.md) so .kplugin stays clean.
 """
+
 import json
-import pathlib
+import os
 import sys
 import zipfile
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
 ALLOWED_TOP = ("kimi.plugin.json", "locales", "skills", "assets", "README.md")
 
 
 def main():
-    src = pathlib.Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else ROOT
-    dst = pathlib.Path(sys.argv[2]).resolve() if len(sys.argv) > 2 else ROOT / "mufakkira.kplugin"
+    root = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    if not os.path.isfile(os.path.join(root, "kimi.plugin.json")):
+        raise SystemExit(f"No kimi.plugin.json in {root}")
+    out = root.rstrip(os.sep) + ".kplugin"
     files = []
-    for item in sorted(src.rglob("*")):
-        if not item.is_file():
+    for top in ALLOWED_TOP:
+        full = os.path.join(root, top)
+        if not os.path.exists(full):
             continue
-        rel = item.relative_to(src)
-        if rel.parts[0] not in ALLOWED_TOP:
-            continue
-        if "__pycache__" in rel.parts or item.suffix in (".pyc", ".pyo", ".db", ".sqlite3"):
-            continue
-        files.append((rel.as_posix(), item))
-    with zipfile.ZipFile(dst, "w", zipfile.ZIP_DEFLATED) as zf:
-        for name, path in files:
-            zf.write(path, arcname=name)
-    print(json.dumps({"packed": str(dst), "files": len(files), "bytes": dst.stat().st_size}))
+        if os.path.isfile(full):
+            files.append((full, top))
+        else:
+            for r, dirs, fs in os.walk(full):
+                dirs[:] = sorted(d for d in dirs if d != "__pycache__")
+                for f in sorted(fs):
+                    if f.endswith((".pyc", ".db", ".sqlite3")):
+                        continue
+                    p = os.path.join(r, f)
+                    rel = os.path.relpath(p, root).replace(os.sep, "/")
+                    files.append((p, rel))
+    with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as zf:
+        for src, arc in sorted(files, key=lambda x: x[1]):
+            zf.write(src, arc)
+    print(json.dumps({"packed": out, "files": len(files), "bytes": os.path.getsize(out)}))
 
 
 if __name__ == "__main__":
