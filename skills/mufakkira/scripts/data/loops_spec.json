@@ -1,1 +1,130 @@
-[placeholder_loops]
+{
+  "loops": [
+    {
+      "id": "L0",
+      "name": "Pre-Cognitive Tazkiya Loop",
+      "class": "Inner / spiritual preparation loop",
+      "trigger": "G0 fails: heart rusted (ran), locked (aqfal) or full of kibr/hawa.",
+      "path": "G0 (No) -> T0 Tazkiya/Sadr-Sharh -> back to S0/G0.",
+      "exit_condition": "Exit when sadr opens (39:22) and intention is clean. If repeated remorse fails to change act -> go to Poster 4 moral loop (L10A via Muhasaba & corrective deed).",
+      "sources": "Q 91:9, 39:22; Ghazali (polishing mirror)."
+    },
+    {
+      "id": "L1",
+      "name": "Intake–Memory Recall Loop",
+      "class": "Perceptual & mnemonic loop",
+      "trigger": "Image or meaning stock too thin or ambiguous to model problem.",
+      "path": "S2C (Memory) -> S1A (Directed Nazar & fresh observation) -> S2A-S2C.",
+      "exit_condition": "Exit when khayal holds stable forms and hafiza retrieves relevant prior cases.",
+      "sources": "Ibn Sina (common sense, khayal, memory); Ghazali (tadhakkur vs hifz)."
+    },
+    {
+      "id": "L2",
+      "name": "Creative Compose–Decompose Loop (Ta'lif <-> Tafsil)",
+      "class": "Core creativity micro-loop",
+      "trigger": "New combination is awkward, lumpy or missing function (also design rework from D2).",
+      "path": "M1 (Ta'lif) <-> M2 (Tafsil); plus D2 fail (proportion check) -> M1.",
+      "exit_condition": "Exit when composite has both novelty (ta'lif) and clean part-integrity (tafsil).",
+      "sources": "Ibn Sina / IEP (mutakhayyila/mufakkira combines & separates images to produce new images)."
+    },
+    {
+      "id": "L3",
+      "name": "Articulation–Clarification Loop (Ism-Bayan Feedback)",
+      "class": "Language-cognition feedback loop",
+      "trigger": "Speaking or writing the idea in Bayan exposes hidden gaps in inner ma'na.",
+      "path": "M5 (Bayan) -> M1/M2 (re-compose/re-divide) -> M4 (Ism-Musamma check) -> M5.",
+      "exit_condition": "Exit when external bayan (speech, qalam writing, gesture) matches inner maqasid without distortion.",
+      "sources": "Q 55:4 (Bayan = i'rab 'amma fi al-damir — Ibn Ashur), Q 96:4 (qalam), Q 2:31 (Ism <-> Musamma)."
+    },
+    {
+      "id": "L4",
+      "name": "Evidence & Tajriba Loop",
+      "class": "Epistemic / scientific verification loop",
+      "trigger": "Evidence insufficient (only zann, 17:36), report unverified (49:6) or middle term missing (Ibn Sina).",
+      "path": "R2/R3 (or W1 / L4 Hub LC1) -> S1A (Empirical Intake & Tajriba) / Q_OBS -> fresh evidence back to model.",
+      "exit_condition": "Exit when premises rest on proven 'ilm and repeatable tajriba. HALTING RULE: after 3+ cycles with no new evidence -> Tawaqquf (suspend), small Amal, or Shura — never endless doubt.",
+      "sources": "Q 17:36, 49:6; Ibn Sina (middle-term hunt & demand-driven tajriba), Fakhr al-Razi (ilm vs zann)."
+    },
+    {
+      "id": "L5",
+      "name": "Mantiq & Abstraction Repair Loop",
+      "class": "Logical-form repair loop",
+      "trigger": "Syllogism form invalid (equivocation, false inference) or universal abstraction contaminated by particulars.",
+      "path": "R4 (Mantiq gate Fail) -> M2 (Tafsil) & tajrid (re-abstraction) -> rebuild R3.",
+      "exit_condition": "Exit when qiyas form is valid; if premises remain non-certain, downgrade output label to Zann (O2) rather than pretend burhan.",
+      "sources": "Ghazali (Mihakk al-Nazar — logic as touchstone), Ibn Sina (tajrid), Ibn Rushd (5 premise types; demonstration requires necessary premises)."
+    },
+    {
+      "id": "L6",
+      "name": "Tadabbur Consistency & Naẓm Loop",
+      "class": "Macro-coherence loop",
+      "trigger": "Macro-consistency check finds ikhtilaf (mutual contradiction, 4:82) or clash with established verified knowledge.",
+      "path": "R5 (Tadabbur Fail) / LC1 (L6 branch) -> M1/H1 (re-compose model) -> full verification again.",
+      "exit_condition": "Exit when micro-maqasid (details' purposes) and macro-naẓm (whole system's coherence) agree.",
+      "sources": "Q 4:82 (law kana min 'indi ghayri Allah la-wajadu fihi ikhtilafan kathira); Ibn Ashur (tadabbur's two levels: details->maqasid & whole Quran -> source proof)."
+    },
+    {
+      "id": "L7",
+      "name": "De-Biasing, Tazyin & Conscience Loop",
+      "class": "Moral-epistemic de-biasing loop",
+      "trigger": "Detection of tazyin (35:8), hawa, 2:75 rationalization, taqlid (2:170) OR self-reproach of Nafs Lawwama (75:2).",
+      "path": "F2/P1-P3 -> H7 (Muhasaba + external critic/nasih/shura) -> S0/G0; on soul level UP2 (Lawwama) -> UP3 (Muhasaba).",
+      "exit_condition": "Exit when ego adornment stripped and motive passes intention audit. Note Ibn Ashur's warning on 35:8: under tazyeen people reject advice — so external shura input is deliberately forced into the loop.",
+      "sources": "Q 35:8, 15:39, 2:75, 2:170, 75:2, 42:38 (shura); Ghazali (muhasaba), Ibn Ashur (35:8)."
+    },
+    {
+      "id": "L8",
+      "name": "Ta'bir / Symbolic Decoding Loop",
+      "class": "Symbolic-imagination calibration loop",
+      "trigger": "Input or residue is a dream (ru'ya/manam), vision or parable carrying symbolic form rather than literal proposition.",
+      "path": "Dream/Symbol -> Ta'bir (V2 / D_TB / Q_TB) -> cross-check with waking context, bodily state & revelation -> ambiguous -> re-interpret; literal hazard -> F3 loops back to V2.",
+      "exit_condition": "Exit when symbolic meaning is decoded without naive literalism (37:102-107 fidya principle). Never let dream bypass F4 moral/tazkiya check.",
+      "sources": "Q 12:4, 12:6, 12:43, 12:100, 37:102-107, 48:27; Ibn Sina (ta'bir & humoral distortion in dreams), Ibn Ashur (ta'wil & ru'ya)."
+    },
+    {
+      "id": "L9",
+      "name": "Empirical Consequence Loop (World -> New Data)",
+      "class": "Outer real-world feedback loop",
+      "trigger": "Artifacts, prototypes or social policies (O2 tested small, O3 craft, O4 institutions) released into world produce real outcomes.",
+      "path": "O2/O3/O4 -> World Consequence Monitor (C_L9 on Poster 1 bus) -> returns to Stage 1 (S1A) as fresh empirical input.",
+      "exit_condition": "Continuous (open-ended engineering/scientific loop); each cycle must update model honestly rather than hiding failure (17:36).",
+      "sources": "Q 17:36, 49:6, 87:2-3; Ibn Sina (tajriba), Ibn Tufayl (empirical self-learning of Hayy), Iqbal (testing ideas through deed)."
+    },
+    {
+      "id": "L10A",
+      "name": "Virtuous Soul Spiral (Upward Substantial Motion)",
+      "class": "Moral-spiritual developmental spiral (compounding upward)",
+      "trigger": "Good deeds + dhikr/shukr remove ran and stabilize fu'ad, lifting nafs states upward.",
+      "path": "O4/O6 -> L10A Controller (Dhikr/Shukr/Tazkiya) -> G0/S0 (polished mirror); on soul map: UP4 (Mutma'inna) -> UP1 (Mujahada/Dhikr) & -> NA0 (transforms baseline self).",
+      "exit_condition": "Open-ended growth spiral (never 'finished' in dunya — paired with 20:114 'rabbi zidni ilma'). Each turn increases capacity of imagination and discernment.",
+      "sources": "Q 3:191, 11:120, 16:78, 89:27, 12:53 -> 75:2 -> 89:27 progression; Ghazali (mirror ladder), Mulla Sadra (harakat jawhariyya — substantial motion intensifying soul), Iqbal (Khudi strengthening)."
+    },
+    {
+      "id": "L10B",
+      "name": "Vicious Soul Spiral + Tawba Escape",
+      "class": "Negative habituation loop (compounding downward)",
+      "trigger": "Ignored truth or repeated deliberate sin thickens ran and tightens locks, lowering future discernment.",
+      "path": "DN1 (Hawa/Tazyin) -> DN2 (Sin/2:75 distortion) -> DN3 (Ran 83:14 & Locks 47:24) -> DN4 (Rejects advice, 35:8) -> back to DN1 and degrades NC0/G0.",
+      "exit_condition": "No self-generated exit once qalb is sealed — needs external/divine intervention via ESC (Tawba + Dhikr + Mercy remembrance, Q 39:53 ref) which breaks into UP1/L10A; crisis (shubha/wake-up) also routes to S0.",
+      "sources": "Q 83:14, 47:24, 35:8, 2:75, 39:53 (ref); Ibn Ashur (35:8 closed to naseeha), Ghazali (al-Munqidh crisis-to-light & ran)."
+    },
+    {
+      "id": "L11",
+      "name": "Civilizational Khilafa & Ijtihad Loop (with L11A Stagnation Sub-loop)",
+      "class": "Generational / civilizational feedback loop",
+      "trigger": "Outputs of Generation N (texts, crafts, laws, habits) sediment into heritage inherited by Generation N+1.",
+      "path": "CG1 (S0-S8 engine) -> CG2 (initiative, 13:11) -> CSED (heritage) -> INH (Inheritance Fork) -> Path A (Taqlid -> L11A stagnation loop back to CSED) / Path B (Rootless cut-off -> crisis back to Wahy CS1) / Path C (Guided Ijtihad -> Progressive Creation R_C -> L11 enriches CSED).",
+      "exit_condition": "Open-ended across history under fixed boundary 33:40 (no new legislative wahy). Healthy exit condition for each generation is guided ijtihad ('guided but unhampered', Iqbal) rather than taqlid or total rupture.",
+      "sources": "Q 2:30, 2:31, 2:170-171, 13:11, 33:40, 35:1 (ref), 52:35-36; Ibn Ashur (khilafa = teaching progeny + sann al-nizam), Iqbal (progressive creation, tajdid, guided but unhampered), Ikhwan (san'a heritage)."
+    },
+    {
+      "id": "L12",
+      "name": "Doubt–Pedagogy Re-Entry Loop (Shubha & Teaching Back)",
+      "class": "Post-yaqin epistemic & pedagogical loop",
+      "trigger": "Either a new intellectual doubt (shubha) arises after yaqin OR you must explain inner witnessed knowledge to someone who lacks it.",
+      "path": "Y2 (Sukun) / Y_A/Y_B -> L12 Controller -> R1 (Tafakkur) or Q0/H1 -> builds fresh burhan & bayan -> verified conclusion.",
+      "exit_condition": "Exit when objection is answered by proof or inner yaqin translated into clear bayan. Does NOT deny sukun — it turns lived certainty into communicable teaching for others (2:33 anbi'hum, 12:111 tafsil).",
+      "sources": "Q 2:260, 2:33, 41:53, 12:111; Ibn Sina (prophet/scholar translates intellective knowledge into language & images; intellective mushahada retains middle-term structure), Iqbal (thought and intuition organically related)."
+    }
+  ]
+}

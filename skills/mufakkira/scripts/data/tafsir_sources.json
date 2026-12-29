@@ -1,0 +1,56 @@
+{
+  "source": "Quran.com API v4 /resources/tafsirs (verified at build time)",
+  "default_english_id": 169,
+  "default_arabic_id": 14,
+  "note": "Ibn Ashur's al-Tahrir wa'l-Tanwir is NOT in Quran.com's hosted tafsir list; never label another text as Ibn Ashur. For Ibn Ashur verbatim text, supply a local JSONL corpus (--corpus path) built from a licensed source (compatible with quran-tafsir-skill).",
+  "tafsirs": {
+    "169": {
+      "id": 169,
+      "name": "Ibn Kathir (Abridged)",
+      "author": "Hafiz Ibn Kathir",
+      "language": "english"
+    },
+    "168": {
+      "id": 168,
+      "name": "Ma'arif al-Qur'an",
+      "author": "Mufti Muhammad Shafi",
+      "language": "english"
+    },
+    "15": {
+      "id": 15,
+      "name": "Tafsir al-Tabari",
+      "author": "Al-Tabari",
+      "language": "arabic"
+    },
+    "14": {
+      "id": 14,
+      "name": "Tafsir Ibn Kathir (Arabic)",
+      "author": "Hafiz Ibn Kathir",
+      "language": "arabic"
+    },
+    "90": {
+      "id": 90,
+      "name": "Al-Qurtubi",
+      "author": "Al-Qurtubi",
+      "language": "arabic"
+    },
+    "91": {
+      "id": 91,
+      "name": "Al-Sa'di",
+      "author": "Al-Sa'di",
+      "language": "arabic"
+    },
+    "93": {
+      "id": 93,
+      "name": "Al-Tafsir al-Wasit (Tantawi)",
+      "author": "Muhammad Sayyid Tantawi",
+      "language": "arabic"
+    },
+    "157": {
+      "id": 157,
+      "name": "Fi Zilal al-Quran",
+      "author": "Sayyid Qutb",
+      "language": "urdu"
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "stages": [
+    {
+      "id": "S0",
+      "label": "S0",
+      "name": "Pre-Cognitive Preparation (Tazkiya & Isti'dad)",
+      "input": "Inputs I1-I5 plus person's current qalb/nafs condition.",
+      "mechanism": "Cleans mirror (Ghazali), sets intention (niyya), recalls humble origin (alaq, 96:2; Bismi Rabbika, 96:1), verifies isti'dad (innate readiness gifted by God — Ibn Ashur on 55:4). Gate G0 asks whether sadr is open (39:22) or locked/rusty (47:24, 83:14).",
+      "output": "Prepared receptivity entering Stage 1 channels.",
+      "fail_path": "Fail G0 -> Tazkiya & Sadr-Sharh node (T0) -> Loop L0 back to S0 until receptive.",
+      "sources": "Q 39:22, 47:24, 83:14, 91:9, 96:1-2 | Ghazali (mirror, Ihya), Ibn Ashur (isti'dad, 55:4), Ibn Sina (readiness of potential intellect)."
+    },
+    {
+      "id": "S1",
+      "label": "S1",
+      "name": "Intake, Reception & Initial Filter",
+      "input": "Sensory signals, Quranic text, social khabar, inner spontaneous images/ilham.",
+      "mechanism": "Four distinct intake lanes: S1A empirical Nazar asking kayfa (88:17-20); S1B Iqra (jam' al-mutafarriqat — gathering scattered meanings) + Qalam writing record (96:1-5); S1C Khabar gate (49:6 fa-tabyyanu) sending unverified reports to Tawaqquf (W1); S1D inner input tagged non-mas'um (Ibn Ashur on 42:51 — non-prophet ilham is non-uniform and unregulated).",
+      "output": "Tagged & partly verified perceptual/textual streams.",
+      "fail_path": "Unverified khabar -> W1 (Tawaqquf) -> Loop L4 to seek proof; never straight to belief.",
+      "sources": "Q 49:6, 17:36, 88:17-20, 96:1-5, 42:51, 91:8 | Ibn Ashur (2:31, 42:51, 55:4), Fakhr al-Razi (17:36), Ibn Kathir (55:4 nuṭq)."
+    },
+    {
+      "id": "S2",
+      "label": "S2",
+      "name": "Integration, Imaging, Memory & Estimation",
+      "input": "Streams from S1A-S1D.",
+      "mechanism": "Common sense (hiss mushtarak) integrates 5 senses into one object (S2A). Khayal/musawwira stores spatial particular forms when stimulus is absent (S2B — Ghazali's 'psychic possession'). Wahm (S2D) estimates non-sensory ma'ani like harm/benefit in particulars (can err — flagged). Hafiza/dhakira & tadhakkur store and recall meanings & images (S2C).",
+      "output": "Stable image stock in khayal and meaning stock in memory.",
+      "fail_path": "Insufficient images -> Loop L1 (recall via tadhakkur + directed re-observation in S1A).",
+      "sources": "Q 16:78, 67:23 | Ibn Sina (5 internal senses), Ghazali (Ihya list: hiss mushtarak, khayal, tafakkur, tadhakkur, hifz), Ibn Rushd (3 inner powers; mufakkira covers part of wahm), Ikhwan."
+    },
+    {
+      "id": "S3-S4",
+      "label": "S3-S4",
+      "name": "Symbolic Decoding & Creative Synthesis Workshop",
+      "input": "Images from S2B, ma'ani from S2D/S2C, inner symbols from S1D/S2D.",
+      "mechanism": "Inner symbols go through Ta'bir/Ta'wil decoder (V2 — 12:6, 12:100). Main creative engine Mufakkira runs Ta'lif (compose novel whole, M1) and Tafsil (divide & inspect parts, M2). Analogical mapping Mathal maps known to unknown with zabad foam-vs-benefit filter (M3 — 13:17, 29:43). Ism-Musamma links concept to name (M4 — 2:31, Ibn Ashur). Bayan expresses inner maqasid into speech, writing or gesture (M5 — 55:4, Ibn Ashur's i'rab 'amma fi al-damir).",
+      "output": "Named, articulated candidate model OR candidate symbolic/craft work.",
+      "fail_path": "Micro-loop L2 (M1<->M2 compose-decompose); Loop L3 (M5 -> M1 articulation exposes gaps).",
+      "sources": "Q 2:31-33, 12:6, 12:43, 12:100, 13:17, 14:24, 29:43, 55:4, 96:4 | Ibn Sina (mufakkira ta'lif/tafsil), al-Farabi (muhakat takhyiliyya — imagination imitates intelligibles via sensibles), Ikhwan (craft & language in riyadi sciences, Adam's names in Risala 23/28/31), Ibn Ashur."
+    },
+    {
+      "id": "S5",
+      "label": "S5 (Track A)",
+      "name": "Rational Verification Engine (For Truth Claims)",
+      "input": "Articulated truth-claims and causal/interpretive models from Bayan (M5).",
+      "mechanism": "Tafakkur unfolds meaning & hikma (R1 — Form V, 17x; guarded against Form II fakkarа scheming, 74:18). Nazar + Tajriba audits evidence and properties (R2 — Fakhr al-Razi's non-homogeneous induction from 88:17, Ibn Sina tajriba). Qiyas burhani finds middle term (hadd awsat) and abstracts universal via tajrid & Active Intellect (R3). Mantiq gate checks form, equivocation & premise grade (R4 — Ghazali miḥakk, Ibn Rushd premise classification). Tadabbur checks micro-maqasid & macro consistency / 4:82 ikhtilaf test (R5 — Ibn Ashur's two levels).",
+      "output": "Verified discursive model (tagged Qat'i or Zann) OR diagnostic failure.",
+      "fail_path": "Fail R2/R3 -> Loop L4 (more data/tajriba); Fail R4 -> Loop L5 (re-analyze & re-abstract); Fail R5 -> Loop L6 (re-compose model due to ikhtilaf).",
+      "sources": "Q 17:36, 4:82, 23:68 (yaddabbaru), 38:29 (li-yaddabbaru), 47:24, 74:18, 3:191, 88:17-20 | Ibn Sina, Fakhr al-Razi, Ghazali, Ibn Rushd (burhan vs jadal vs khitaba), Ibn Ashur (tadabbur)."
+    },
+    {
+      "id": "TB",
+      "label": "Track B",
+      "name": "Design, Symbolic & Benefit Check (For Art, Parables & Craft)",
+      "input": "Symbolic works, poems, parables, craft designs and institutional forms that are NOT meant to be syllogisms.",
+      "mechanism": "Matches medium to audience (D1 — Ibn Rushd's burhan for specialists, khitaba/takhyil for masses; avoid publicizing specialist ta'wil; Quran's mathal for all but understood by 'alimun, 29:43). Checks Taswiya (proportion), Taqdir (constraints/limits) and Hidaya (right orientation) from 87:2-3 plus 13:17 enduring-benefit filter and 3:191 non-batil purpose (D2).",
+      "output": "Proportionate, purposeful creative prototype ready for Furqan.",
+      "fail_path": "Fail D2 -> Loop L2 (redesign in Ta'lif).",
+      "sources": "Q 87:2-3, 13:17, 3:191, 29:43, 12:111 (qisas -> 'ibra) | Ibn Rushd (imaginative premises of poetry & sophistry contrast), al-Farabi, Ikhwan (san'a imitates divine craft), Ibn Ashur (maqasid)."
+    },
+    {
+      "id": "S6",
+      "label": "S6",
+      "name": "Furqan / Tamyiz Firewall (4 Non-Bypassable Gates)",
+      "input": "Verified rational models from Track A AND symbolic/craft candidates from Track B (plus decoded dreams).",
+      "mechanism": "F1 Wahy Boundary (contradicts revealed rule or claims new legislative wahy? 42:51, 33:40). F2 Tazyin & Ego Filter (evil beautified as good 35:8/15:39, distortion after knowing 2:75, blind taqlid 2:170, sophistry). F3 Ta'bir Non-Literal Safety (symbolic vs literal: Ibrahim 37:102 -> fidya 37:107 arbitration). F4 Tazkiya & Fruit (leads to tazkiya 91:9 & manfa'a 13:17 or fujur/waswas 114:4-5? Mulla Sadra lower vs higher imaginal sources).",
+      "output": "Cleared candidates with clean provenance OR rejected/quarantined outputs.",
+      "fail_path": "Fail F1 -> RJ1 Hard Reject (no loop overrides!). Fail F2 -> H7 Muhasaba & Shura -> Loop L7 to S0. Fail F3 -> Loop L8 to Ta'bir V2. Fail F4 -> RJ2 Quarantine -> O5.",
+      "sources": "Q 42:51, 33:40, 91:8-9, 35:8, 15:39, 2:75, 2:170, 37:102-107, 12:100, 114:4-5, 42:38 (shura ref) | Ibn Ashur (42:51 non-mas'um ilham, 35:8, 37:102), Mulla Sadra (two imaginal worlds), Ghazali (muhasaba), Ibn Sina (wahm/dream audit)."
+    },
+    {
+      "id": "S7",
+      "label": "S7",
+      "name": "Yaqin, Confidence Labeling & Sukun",
+      "input": "Furqan-cleared candidates.",
+      "mechanism": "Y1 attaches honest epistemic label: Qat'i/Yaqin vs Zann vs Takhyil/'Ibra. Y2 (Sukun al-Itminan) models Ibn Ashur on 2:260 — transition from ma'alaja al-fikr wa-l-nazar (effortful motion of inference) to simplicity of witnessed necessity ('ilm daruri / mushahada) where heart no longer needs to re-run inference; harmonizes with Ibn Sina's non-discursive intellection (structured by middle terms without sequential delay) and Iqbal's organically related intuition & intellect. Y3 issues confidence verdict.",
+      "output": "Confidence-labeled knowledge (O1) or explicit hypothesis (O2) or inner witness state (O6).",
+      "fail_path": "Loop L12: new shubha (doubt) or need to teach others (who lack your direct yaqin) routes back to Tafakkur (R1) to build discursive burhan/bayan.",
+      "sources": "Q 2:260, 53:11, 20:114, 17:36 | Ibn Ashur (2:260 verbatim), Ibn Sina (mushahada & middle terms), Ghazali (inner light, Munqidh), Iqbal (intuition-thought unity)."
+    },
+    {
+      "id": "S8",
+      "label": "S8",
+      "name": "Externalization into World (Amal, San'a, Bayan, Khilafa)",
+      "input": "Confidence-verdicted outputs Y3 (O1 knowledge or O2 hypothesis).",
+      "mechanism": "Three channels: E1 verbal/symbolic teaching (fitted to audience — Ibn Rushd); E2 craft/prototype (test O2 hypotheses as small reversible tajriba prototypes first — Ikhwan, Ibn Tufayl); E3 moral/institutional action (sann al-nizam and khilafa — Ibn Ashur on 2:30 — opposing fisad & bloodshed, grounded in inner change first — Iqbal on 13:11).",
+      "output": "Externalized acts, artifacts, teachings and institutions entering Outputs O1-O6.",
+      "fail_path": "Flows into outer loops L9 (world consequence test), L10A/L10B (moral soul feedback) and L11 (generational inheritance).",
+      "sources": "Q 2:30, 2:33, 13:11, 87:2-3 | Ibn Ashur (khalifa as tasarruf & sann al-nizam, teaching progeny), Ikhwan (craft), Ibn Tufayl (Hayy ibn Yaqzan), Ibn Rushd (Faṣl al-Maqal), Iqbal ('deed rather than idea')."
+    }
+  ]
+}

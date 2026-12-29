@@ -1,0 +1,74 @@
+{
+  "philosophers": [
+    {
+      "thinker": "Ikhwan al-Safa (Rasā'il, 10th c.)",
+      "contribution": "Riyadi sciences foundation (language, grammar, arithmetic, prosody, crafts before falsafa); Adamic names (2:31 cited in Epistles 23, 28, 31); crafts/san'a imitate divine maker; number/proportion as order.",
+      "locations": "S1B (language/prosody input), E2 (san'a craft output), L11 (craft & science heritage), 2:30-31 keynote (tasmiya)."
+    },
+    {
+      "thinker": "Al-Farabi (d. 950)",
+      "contribution": "Quwwa mutakhayyila deals with sensibles and imitates intelligibles through sensible likenesses (muhakat), unlike pure intellect; prophet's supreme imagination receives intelligibles as sensory images via Active Intellect; takhyil for the multitude.",
+      "locations": "V2 & M3 (symbolic likeness & mathal translation), D1 (mass teaching via takhyil/mathal), Poster 2 P2A note (active intellect & imagination bridge)."
+    },
+    {
+      "thinker": "Ibn Sina (Avicenna, d. 1037)",
+      "contribution": "5 internal senses (hiss mushtarak, khayal/musawwira, wahm estimative, mutakhayyila/mufakkira, hafiza); mufakkira's ta'lif & tafsil; wahm perceives particular ma'ani (can err); middle-term hunt (hadd awsat); demand-driven Active Intellect effluence; intellect stores no images; 4 intellect stages; tajriba & non-discursive mushahada with middle-term structure; humoral distortion in dreams -> ta'bir; Flying Man thought experiment.",
+      "locations": "S2A-S2D, M1-M2, R2-R3, Y2, L1, L2, L4, L5, L8, L9; Poster 2 P2A & P2B (entire micro-engine)."
+    },
+    {
+      "thinker": "Abu Bakr al-Razi (d. 925/935)",
+      "contribution": "Equal aptitude of 'aql across humans (no monopoly of truth by prophets or masters); future progress of knowledge possible; empirical critique of authorities (Shukuk 'ala Jalinūs — testing Galen); reason regulates passions moderately (al-Tibb al-Ruhani). Distinct from Quranic mainstream on wahy & five eternals — flagged as boundary tension.",
+      "locations": "S1C & S1A critical testing spirit, L4/L9 anti-taqlid empirical challenge, Poster 3 anti-authority guard (balanced against F1 Wahy gate & I1 criterion)."
+    },
+    {
+      "thinker": "Fakhr al-Din al-Razi (d. 1210)",
+      "contribution": "Wujub nazar; certainty requires proven premises, zann cannot ground theological yaqin; 17:36 anti-conjecture; non-homogeneous induction on 88:17 (why camel, sky, mountains, earth? -> method applies to all types) & functional co-occurrence of benefits (khawas & manafi' -> Wise Maker); wahm in Kalam = illusion (term contrast with Ibn Sina).",
+      "locations": "S1C, R2, R4, Y1 (Zann vs Qat'i labeling), Poster 2 P2A/P3 Q_WB wahm terminology box, Poster 3 Q_PREM & D_Z dispositions."
+    },
+    {
+      "thinker": "Al-Ghazali (d. 1111)",
+      "contribution": "Heart as mirror (rust ran 83:14, polish by dhikr/tawba); outer eye vs blind inner heart (22:46); Ihya's 5 inner senses explicitly naming tafakkur ('cogitative faculty of the heart') alongside khayal, tadhakkur, hifz; logic as miḥakk/touchstone attacking false premises in Tahafut not syllogistic form itself; tafakkur ladder from creatures to divine names; imagination as ladder for beginners & veil if spatialized (tanzih); kashf/dhawq & Munqidh light cast into heart after crisis.",
+      "locations": "S0 & G0 & T0 (mirror polish), S2B/S2C (khayal & tadhakkur/hifz), R1 & R4 (tafakkur & miḥakk), Y2 (inner light), H7 (muhasaba), L0, L7, L10A/B, Poster 3 RUM/HALT loop-halting, Poster 4 Panel A."
+    },
+    {
+      "thinker": "Ibn Rushd (d. 1198)",
+      "contribution": "Truth cannot contradict truth -> ta'wil for apparent conflict by specialists; Quran itself commands nazar & i'tibar (88:17, 59:2); 5 argument types by premises (demonstrative = necessary, dialectical = accepted, rhetorical = received, poetic = imaginative, sophistical = deceiving); burhan highest for philosopher, takhyil/khitaba needed to form masses; don't publicize esoteric ta'wil; cogitative mufakkira refines images & covers part of wahm.",
+      "locations": "S1C, R4 (premise grade & sophistry check), D1 (medium fit & audience), E1 (burhan vs khitaba vs mathal delivery), Poster 2 M_F (mufakkira refinement)."
+    },
+    {
+      "thinker": "Ibn Tufayl (d. 1185)",
+      "contribution": "Hayy ibn Yaqzan: isolated child progresses by observation -> analogy (mushabaha) -> empirical dissection/test -> soul -> cause -> Necessary Being; recapitulates human reason's developmental history; narrative imagination itself used to convey philosophical ascent.",
+      "locations": "S1A & R2 (empirical curiosity), E2 (hands-on test), Poster 4 Panel B T2 (Ibn Tufayl Ladder node inside knowledge lifecycle)."
+    },
+    {
+      "thinker": "Suhrawardi (d. 1191)",
+      "contribution": "Critiques ventricle localization & mechanical brain-impression theory; soul is one perceiver; knowledge by presence ('ilm huduri) above discursive shadow; muthul mu'allaqa (suspended images in neither place nor substrate — later systematized into independent 'alam al-mithal by commentators like Shahrazuri); uses symbolic allegory himself (al-Ghurba al-Gharbiyya: East = light/intellect, West = dark exile).",
+      "locations": "Poster 2 P2A M_S (Suhrawardi's Critique counter-model node), Poster 2 D_3 (imaginal sources), supports non-reductive dream/vision lane while L8 Ta'bir disciplines it."
+    },
+    {
+      "thinker": "Ibn Arabi (d. 1240)",
+      "contribution": "Khayal as barzakh (gives body to spirit and spirit to body); 3 levels: khayal mutlaq (cosmos as self-disclosure), khayal munfasil (objective detached imaginal world — Gabriel's bashar form 19:17 ref) and khayal muttasil (attached personal faculty); Corbin's 'imaginal' (encountered, has its own life) vs 'merely imaginary' — resists Jungian psychological reduction AND resists confusing personal images with objective world; disciplined by sharia & yaqin.",
+      "locations": "Poster 1 V2 & F3/F4 (symbolic discipline), Poster 3 LIM (tanzih & epistemic boundaries on imaginal claims) & Q_WS (distinguishing waswas/private image from higher source), context note on Imagination metaphysics in Guide."
+    },
+    {
+      "thinker": "Mulla Sadra (17th c.)",
+      "contribution": "Mental existence (wujud dhihni): soul creates real mental beings analogous to God's creation of substantial forms (different intensities of being, not subjective idealism); imaginative faculty itself incorporeal/incorruptible ('psychic man' bridge between corporeal & intellectual man); rejects mirror images/rainbows as detached imaginal beings; distinguishes lower internal imaginal world (soul-generated fantasies & satanic temptations) from higher detached world (from higher intellects); haraka jawhariyya (substantial motion).",
+      "locations": "F4 (source discrimination of images), L10A (soul's substantial motion upward spiral), Poster 3 P_WS (lower soul-generated images vs higher source), Poster 2 D_3 (three source mixing in dreams)."
+    },
+    {
+      "thinker": "Ibn Ashur / Muhammad al-Tahir ibn Ashur (d. 1973)",
+      "contribution": "2:31 is detailed proof of human khalifa merit: taught names & articulated them ('anbi' hum'); khalifa on 2:30 = tasarruf in creatures in endless ways + sann al-nizam (order/law) + teaching progeny; 55:4 bayan = i'rab 'amma fi al-damir (expressing inner maqasid via speech/gesture/glance) gifted via isti'dad & ilham of language; tadabbur two levels (details->maqasid & whole Quran->source proof, naẓm); 2:260 from 'ilm nazari burhani through ma'alaja al-fikr to sukun of witnessed yaqin; 42:51 non-prophet ilham is non-mas'um, non-regular/unregulated; 91:8 ilham definition (without teaching/experience/reflection) & both fujur/taqwah inspired; 35:8 tazyin rejects naseeha.",
+      "locations": "S0/S1D (isti'dad & non-mas'um tag), M4-M5 (Ism-Musamma & Bayan), R5 (tadabbur micro+macro, 4:82), F1/F2/F3, Y2 (Sukun al-Itminan), E3 (khilafa & sann al-nizam), L3, L6, L7, L11 — backbone of Quranic-linguistic spine."
+    },
+    {
+      "thinker": "Muhammad Iqbal (d. 1938)",
+      "contribution": "Three modes: sense-perception of nature (empirical attitude as worship), discursive thought, and intuition — 'thought and intuition are organically related', not enemies; finite Ego (Khudi) strengthens rather than dissolving; Ultimate Reality as Ultimate Ego; 'Nature is to the Divine Self as character is to the human self'; God co-worker 'provided man takes the initiative' (13:11); 'The Qur'an emphasizes deed rather than idea'; life as 'process of progressive creation' — each generation 'guided but unhampered' (ijtihad); prophet's return is creative (re-entering sweep of time to create new world of ideals) vs mystic's stay; finality of prophethood.",
+      "locations": "Y2 (intuition/witness linked to thought), E3/O4 (deed, khilafa & initiative on 13:11), L10A (Khudi strengthening), L11 & Poster 4 Panel C (guided but unhampered ijtihad, progressive creation, creative return into history within 33:40)."
+    },
+    {
+      "thinker": "Tafsir pillars used alongside (Ibn Kathir, Tabari/Saheeh Int.)",
+      "contribution": "Ibn Kathir on 55:4 cites al-Hasan al-Basri ('al-bayan yani al-nutq' — bayan is articulate speech, preferring this given context of teaching Qur'an pronunciation/makhraj); Quran Uthmani text from Quran.com open API (all Arabic strings verified against corpus).",
+      "locations": "M5 (Bayan primary anchor alongside Ibn Ashur's broader reading — both shown side by side as distinct tafsir voices, no false consensus)."
+    }
+  ]
+}
