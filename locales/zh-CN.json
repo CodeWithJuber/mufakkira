@@ -1,0 +1,17 @@
+{
+  "displayName": "Mufakkira",
+  "shortDescription": "创意与明辨",
+  "longDescription": "Mufakkira 将受古兰经启发的创造力、想象力与推理转化为可执行工作流。它严格区分经文原文、翻译、经注与创意综合，审查前提来源与形式逻辑，支持 Track A 论证与 Track B 象征工艺双轨，执行 Furqan 防火墙 F1–F4，诚实标注 Qati、Zann、Takhyil、Tawaqquf、Mardud 或内在见证，拦截无效空转循环，并支持安全的本地扩展插件与 tafsir 语料库桥接。",
+  "developerName": "Juber Shaikh",
+  "tryPrompts": [
+    "用 Qat'i 与 Zann 标准审查这个想法并给出小规模试验方案",
+    "按非字面象征原则解读这个梦境符号并做 Furqan 检验",
+    "帮我跳出这个反复空转的过度思考循环并列出下一步"
+  ],
+  "skillOverrides": {
+    "mufakkira": {
+      "displayName": "Mufakkira 创意与明辨推理",
+      "description": "受古兰经启发的创意构思、梦境象征解读、Furqan 检验与循环终止工作流"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "name": "mufakkira",
+  "version": "1.0.0",
+  "description": "Quranic-inspired creativity, imagination and Furqan-gated reasoning engine with a deterministic Python state machine, loop halting and safe extension SDK.",
+  "keywords": [
+    "creativity",
+    "imagination",
+    "reasoning",
+    "quranic-philosophy",
+    "tafsir",
+    "furqan",
+    "epistemology",
+    "anti-rumination",
+    "shura",
+    "agent-skills"
+  ],
+  "author": "Juber Shaikh",
+  "homepage": "https://github.com/CodeWithJuber/mufakkira",
+  "license": "MIT",
+  "skills": "./skills/",
+  "skillInstructions": "Use the mufakkira skill when the user wants creative ideation, invention, symbolic or dream interpretation, imaginative analogies, deep premise/logic audits, Qat'i vs Zann labeling, testing whether an inner insight or dream is guidance vs waswas/tazyin, escaping an overthinking loop, or taqlid vs ijtihad analysis grounded in Quranic and Islamic philosophical sources. For routine rewrites, translations, greetings or simple single-fact lookups, answer directly. Always run the bundled engine via `python3 <SKILL_DIR>/scripts/mufakkira.py` with `MUFAKKIRA_DB` or `--db` pointing to a writable directory (never inside the read-only skill folder). Never write Quran Arabic from model memory: retrieve it only through the `quran`/`ingest`/`report` commands and copy exact `quran_arabic` strings. Keep Quran Arabic, named translation, attributed tafsir and philosophical/creative synthesis in separate labeled blocks. Non-prophetic inner input is non-mas'um. Never invent external Shura critics or fabricate `critic_id` receipts. Never override F1 hard blocks or HALT loop locks; confirm scope with the user before external or irreversible actions.",
+  "interface": {
+    "defaultLocale": "en-US",
+    "locales": "./locales/",
+    "displayName": "Mufakkira",
+    "shortDescription": "Create with furqan",
+    "longDescription": "Mufakkira turns Quranic-inspired creativity, imagination and reasoning into an executable workflow. It separates Quran text, translation, tafsir and creative synthesis; checks premise provenance and formal logic; runs Track A proof or Track B art and symbol checks; enforces the Furqan firewall F1-F4; labels outputs Qati, Zann, Takhyil, Tawaqquf, Mardud or inner witness; halts non-converging loops; and supports safe extension plugins. Includes exact Uthmani text and tafsir bridges.",
+    "developerName": "Juber Shaikh",
+    "websiteURL": "https://github.com/CodeWithJuber/mufakkira",
+    "iconUrl": "https://cdn.jsdelivr.net/gh/CodeWithJuber/mufakkira@edd8359b417c448dd390890e7fd44523f59e8f70/assets/icon.svg",
+    "category": "PRODUCTIVITY",
+    "brandColor": {
+      "light": "#FF9500",
+      "dark": "#FF9500"
+    },
+    "tryPrompts": [
+      "Test this idea for Qati vs Zann and give me a pilot plan",
+      "Interpret this dream symbol without naive literalism",
+      "Help me escape this overthinking loop with fresh evidence"
+    ],
+    "skillOverrides": {
+      "mufakkira": {
+        "displayName": "Mufakkira Creative Reasoning",
+        "description": "Quranic-inspired creativity, dream/symbol decoding, Furqan verification and loop halting"
+      }
+    }
+  }
+}
