@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.mufakkira/
+*.db
+.DS_Store
+skills/mufakkira/scripts/data/quran_core.json
